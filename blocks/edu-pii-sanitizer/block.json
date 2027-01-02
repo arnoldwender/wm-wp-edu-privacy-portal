@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "wm/edu-pii-sanitizer",
+  "version": "1.2.6",
+  "title": "PII-Pseudonymisierung (Demo)",
+  "category": "widgets",
+  "icon": "lock",
+  "description": "Demo zur Ersetzung von Datumsangaben und Klassenbezeichnungen durch Platzhalter.",
+  "keywords": [
+    "pii",
+    "sanitizer",
+    "schule",
+    "datenschutz",
+    "ki"
+  ],
+  "textdomain": "wm-edu-privacy-portal",
+  "editorScript": "wm-edu-portal-blocks-editor",
+  "attributes": {},
+  "supports": {
+    "html": false,
+    "align": [
+      "wide",
+      "full"
+    ]
+  }
+}

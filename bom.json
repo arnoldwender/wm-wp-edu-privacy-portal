@@ -1,0 +1,41 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-11-18T21:50:28Z",
+    "component": {
+      "type": "application",
+      "name": "wm-edu-privacy-portal",
+      "version": "1.2.6",
+      "description": "Parental consent register with e-mail confirmation, hash-chained audit trail, and school PII pseudonymisation.",
+      "supplier": {
+        "name": "Arnold Wender",
+        "url": [
+          "https://arnoldwender.com"
+        ],
+        "contact": [
+          {
+            "name": "Arnold Wender",
+            "email": "mail@arnoldwender.com"
+          }
+        ]
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:wordpress/wm-edu-privacy-portal@1.2.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c9134d8f952943ea7ea20c566db85993ac1f9fa0326ef8b421b782709d41f98c"
+        }
+      ]
+    }
+  },
+  "components": []
+}
